@@ -1,3 +1,6 @@
+**STILL WORKING WITH 3RD DEC 2026 UPDATE**
+
+
 # Black Ops GSC Compiler
 A compiler and injector for BO3/BO4/Black Ops Cold War GSC Scripts\
 Install via the installer https://github.com/auroradoescode/t7-compiler-custom/releases/ \
